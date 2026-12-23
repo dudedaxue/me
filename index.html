@@ -467,6 +467,33 @@
       margin-bottom: 0.65rem;
     }
 
+    .paper-abstract {
+      margin-top: 0.65rem;
+      border-top: 1px dashed var(--border);
+      padding-top: 0.6rem;
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    .paper-abstract summary {
+      cursor: pointer;
+      color: var(--accent);
+      font-weight: 600;
+      list-style: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    .paper-abstract summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .paper-abstract p {
+      margin-top: 0.5rem;
+      line-height: 1.6;
+    }
+
     .cert-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
@@ -491,6 +518,21 @@
       color: var(--gold);
       font-size: 1.15rem;
       line-height: 1.2;
+    }
+
+    .mentorship-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+    }
+
+    .mentorship-list li::before {
+      content: "• ";
+      color: var(--accent);
+      font-weight: 700;
     }
 
     .photo-banner {
@@ -651,9 +693,10 @@
         <div class="tag-group">
           <span class="badge badge-gold">省级高层次人才项目</span>
           <span class="badge">产学研创新</span>
+          <span class="badge badge-teal">项目编号: JSSCBS20220008</span>
         </div>
         <h3>江苏省“双创博士”人才项目</h3>
-        <p style="margin-bottom: 0;">入选江苏省高层次创新创业人才引进计划（双创博士），致力于推动云计算、人工智能与移动互联网核心技术的科研转化与产业落地。</p>
+        <p style="margin-bottom: 0;">入选江苏省高层次创新创业人才引进计划（双创博士，项目编号：JSSCBS20220008），致力于推动云计算、人工智能与移动互联网核心技术的科研转化与产业落地。</p>
       </div>
     </div>
 
@@ -668,6 +711,10 @@
         <div class="paper-authors"><strong>Ming Chen</strong>, Wenzhong Li, Lin Qian, Sanglu Lu, Daoxu Chen</div>
         <div class="paper-venue">Journal of Computer Science and Technology (JCST), Vol. 35, No. 3, 14 pages, May 2020.</div>
         <a href="https://doi.org/10.1007/s11390-020-9107-3" target="_blank" rel="noopener" style="font-size: 0.85rem; font-weight: 600;">DOI: 10.1007/s11390-020-9107-3 ↗</a>
+        <details class="paper-abstract">
+          <summary>▸ 研究摘要与数据验证</summary>
+          <p>结合循环神经网络与位置兴趣挖掘建模用户下一跳兴趣点推荐，综合考虑时间、地点与好友倾向等上下文特征，在格瓦拉数据集上验证了算法的准确性与有效性。</p>
+        </details>
       </div>
 
       <div class="paper-item">
@@ -679,6 +726,10 @@
         <div class="paper-title">Location-Interest-Aware Community Detection for Mobile Social Networks Based on Auto Encoder</div>
         <div class="paper-authors"><strong>Ming Chen</strong>, Wenzhong Li, Sanglu Lu, Daoxu Chen</div>
         <div class="paper-venue">The 13th International Conference on Knowledge Science, Engineering and Management (KSEM 2019), Athens, Greece, Aug 28–30, 2019.</div>
+        <details class="paper-abstract">
+          <summary>▸ 研究摘要与数据验证</summary>
+          <p>从用户位置签到与社交关系出发，结合 Topic Model 与 Auto Encoder 对签到数据进行分析，实现面向位置兴趣的移动社交网络地理社群划分。</p>
+        </details>
       </div>
 
       <div class="paper-item">
@@ -690,6 +741,10 @@
         <div class="paper-title">Interest-aware next POI Recommendation for Mobile Social Networks</div>
         <div class="paper-authors"><strong>Ming Chen</strong>, Wenzhong Li, Lin Qian, Sanglu Lu, Daoxu Chen</div>
         <div class="paper-venue">The 13th International Conference on Wireless Algorithms, Systems, and Applications (WASA 2018), Tianjin, China, June 20–22, 2018. (EI检索号: 20182605378471)</div>
+        <details class="paper-abstract">
+          <summary>▸ 研究摘要与数据验证</summary>
+          <p>构建时空主题模型刻画用户位置兴趣上下文场景，并结合监督学习预测下一跳兴趣点；基于格瓦拉数据集的实验证实了方法的有效性。</p>
+        </details>
       </div>
 
       <div class="paper-item">
@@ -702,6 +757,10 @@
         <div class="paper-authors"><strong>Ming Chen</strong>, Wenzhong Li, Xu Chen, Zhuo Li, Sanglu Lu, Daoxu Chen</div>
         <div class="paper-venue">Mobile Information Systems, vol. 2016, Article ID 7164126, 16 pages, 2016. (SCI检索号: DT3XN, EI检索号: 20163702788454)</div>
         <a href="https://doi.org/10.1155/2016/7164126" target="_blank" rel="noopener" style="font-size: 0.85rem; font-weight: 600;">DOI: 10.1155/2016/7164126 ↗</a>
+        <details class="paper-abstract">
+          <summary>▸ 研究摘要与数据验证</summary>
+          <p>采用随机游走模型在热门区域部署分布式缓存服务器并推送位置相关数据，在达到 K-匿名隐私保护的同时兼顾高覆盖率、高缓存命中率与低通信开销。</p>
+        </details>
       </div>
 
       <div class="paper-item">
@@ -729,11 +788,11 @@
         <div>
           <div class="card-icon">🎓</div>
           <div class="tag-group">
-            <span class="badge badge-gold">项目主持 (2021.09–2023.09)</span>
+            <span class="badge badge-teal">学生评教 4.89 / 5.00 · 已结题</span>
             <span class="badge">项目编号: CCS54WHZ421029614606018</span>
           </div>
           <h3>教育部产学合作协同育人项目：《面向对象编程基础》阿里云平台课程建设</h3>
-          <p>联合阿里云计算有限公司开展课程建设，构建基于云端 ECS、Cloud Shell、WebIDE 与 QT 图形界面的全流程 C++ 实践教学体系，惠及校内选课与 B 站慕课旁听学子。</p>
+          <p>联合阿里云计算有限公司开展课程建设，构建基于云端 ECS、Cloud Shell、WebIDE 与 QT 图形界面的全流程 C++ 实践教学体系（已顺利结题，学生评教 4.89/5.00），惠及校内选课与 B 站慕课旁听学子。</p>
         </div>
         <div class="card-links">
           <a href="http://cpp.njuer.org" target="_blank" rel="noopener">2023 课程主页 ↗</a>
@@ -748,7 +807,6 @@
           <div class="card-icon">🎤</div>
           <div class="tag-group">
             <span class="badge badge-teal">教育部主办 · 第三届计算机教育大会</span>
-            <span class="badge">2022.03</span>
           </div>
           <h3>《面向对象编程基础》的云上教学实践初探（云计算分论坛报告）</h3>
           <p>受邀在第三届计算机教育大会云计算分论坛分享云端实验环境与工程化编程教学经验；同步在 B 站（dudedaxue）公开完整课程视频与 Gitee 开源代码仓。</p>
@@ -757,8 +815,24 @@
           <a href="https://space.bilibili.com/395471891" target="_blank" rel="noopener">B站课程回放频道 ↗</a>
           <a href="https://gitee.com/cpp-njuer-org/book" target="_blank" rel="noopener">Gitee 课程代码库 ↗</a>
           <a href="https://github.com/dudedaxue/book" target="_blank" rel="noopener">Github 课程代码库 ↗</a>
-          
         </div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top: 1.5rem;">
+      <div>
+        <div class="tag-group">
+          <span class="badge badge-gold">教学竞赛荣誉</span>
+          <span class="badge badge-teal">双创与学科竞赛指导</span>
+          <span class="badge">班级与课程育人</span>
+        </div>
+        <h3>🌱 育人成果、竞赛指导与校内任职</h3>
+        <ul class="mentorship-list">
+          <li><strong>教师教学竞赛：</strong>获南京大学第一届、第二届教师教学竞赛优秀奖。</li>
+          <li><strong>学科与量化竞赛：</strong>指导学生获基金公司全球量化竞赛金奖、学院“学实杯”优秀奖。</li>
+          <li><strong>大创项目结项：</strong>绿色金融省级大创顺利结项；累计结项多个省级与校级大创项目（涵盖无人机系列与量化系列）。</li>
+          <li><strong>班主任与授课履历：</strong>担任金融工程班主任与本科生新生导师，并具备夜大 C++、数据结构、Java 程序设计授课经历。</li>
+        </ul>
       </div>
     </div>
 
@@ -796,7 +870,7 @@
           <a href="https://nju-mirror-help.njuer.org/about.html" target="_blank" rel="noopener">镜像帮助文档 ↗</a>
           <a href="https://mirrors.nju.edu.cn" target="_blank" rel="noopener">NJU Mirrors ↗</a>
           <a href="http://njuer.org" target="_blank" rel="noopener">Mirrors ↗</a>
-        </div>  
+        </div>
       </div>
 
       <div class="card">
@@ -835,7 +909,7 @@
       <div>
         <div class="tag-group">
           <span class="badge badge-gold">呼号 Callsign: BA4VDC & VR2UJN</span>
-          <span class="badge">Grid: OM92KB</span>
+          <span class="badge">Grid: OM92</span>
           <span class="badge badge-teal">数据可视化与通联日志</span>
         </div>
         <h3>📡 业余无线电全球通联数字平台 (qso.cqcq.hk)</h3>
@@ -874,6 +948,7 @@
         <span class="photo-tag"># 南大记忆</span>
         <span class="photo-tag"># 城市与人文纪实</span>
         <span class="photo-tag"># 全画幅人像定焦</span>
+        <span class="photo-tag"># 网球二级裁判</span>
       </div>
     </div>
   </section>
@@ -884,25 +959,15 @@
   </footer>
 
   <script>
-    // ============================================================
-    // 主题切换
-    // ============================================================
     const themeToggle = document.getElementById('themeToggle');
     const htmlEl = document.documentElement;
 
-    // ============================================================
-    // 简体 / 繁体 / 英文 三语切换
-    // 原理：以元素「原始 innerHTML」作为键，切换时整体替换，切回中文时还原
-    // ============================================================
     const I18N_EN = {
-      // 导航
       "陈明博士 · Portfolio": "Dr. Ming Chen · Portfolio",
       "科研与荣誉": "Research & Honors",
       "教学与云计算": "Teaching & Cloud",
       "开源与无线电": "Open Source & Radio",
       "光影人文": "Photography",
-
-      // 首屏
       "🏆 江苏省双创博士人才项目入选者 · 南京大学计算机系博士": "🏆 Jiangsu “Shuangchuang” PhD Talent Program Selectee · PhD, Dept. of Computer Science, Nanjing University",
       "探索计算边界，<br><span>连接云端教学与无线电波</span>": "Pushing the Boundaries of Computing,<br><span>Connecting Cloud Teaching & Radio Waves</span>",
       "专注于移动社交网络、位置隐私保护与深度学习推荐算法研究；深耕《面向对象编程基础》云上教学改革与 AI 教育工具研发；同时是一位开源基础设施建设者、业余无线电爱好者（BA4VDC）与「毒德大学」摄影人。": "Researcher in mobile social networks, location privacy protection, and deep-learning recommendation algorithms; dedicated to cloud-based teaching reform for Object-Oriented Programming Fundamentals and to AI education tooling; also an open-source infrastructure builder, amateur radio operator (BA4VDC), and the photographer behind “Dudedaxue”.",
@@ -913,84 +978,85 @@
       "CCF 推荐 / SCI / EI 一作核心论文": "First-author papers in CCF-recommended / SCI / EI venues",
       "5 项": "5",
       "阿里云云计算与 AI 师资/架构认证": "Alibaba Cloud cloud-computing & AI instructor / architect certifications",
-      "业余无线电全球通联日志记录": "Amateur radio contacts logged worldwide",
-      "开源镜像站 帮助文档": "Mirror Site Help",
+      "开源镜像站   帮助文档": "Mirror Site Help",
       "开源服务群众项目": "Open-source community service project",
-      "「100校友人像摄影计划」光影档案）": "100 Portraits",
       "「100校友人像摄影计划」光影档案": "100 Portraits",
       "个人摄影品牌 毒德大学（dudedaxue.com）": "Personal photography brand Dudedaxue (dudedaxue.com)",
-
-      // 科研
       "科研成果与人才荣誉": "Research Achievements & Honors",
       "聚焦移动群智感知、位置隐私保护（K-匿名与分布式缓存推送）及基于循环神经网络的兴趣点（POI）推荐。": "Focused on mobile crowdsensing, location privacy protection (K-anonymity with distributed cache pushing), and POI recommendation based on recurrent neural networks.",
       "省级高层次人才项目": "Provincial High-Level Talent Program",
       "产学研创新": "Industry–Academia Innovation",
+      "项目编号: JSSCBS20220008": "Project No.: JSSCBS20220008",
       "江苏省“双创博士”人才项目": "Jiangsu “Shuangchuang PhD” Talent Program",
-      "入选江苏省高层次创新创业人才引进计划（双创博士），致力于推动云计算、人工智能与移动互联网核心技术的科研转化与产业落地。": "Selected for the Jiangsu Provincial High-Level Innovation and Entrepreneurship Talent Program (“Shuangchuang PhD”), working to translate core cloud computing, AI, and mobile internet technologies into research outcomes and industrial deployment.",
+      "入选江苏省高层次创新创业人才引进计划（双创博士，项目编号：JSSCBS20220008），致力于推动云计算、人工智能与移动互联网核心技术的科研转化与产业落地。": "Selected for the Jiangsu Provincial High-Level Innovation and Entrepreneurship Talent Program (“Shuangchuang PhD”, No. JSSCBS20220008), working to translate core cloud computing, AI, and mobile internet technologies into research outcomes and industrial deployment.",
       "第一作者": "First Author",
-      "呼号 Callsign: BA4VDC & VR2UJN": "Callsign: BA4VDC & VR2UJN",
       "CCF 推荐 SCI 期刊": "CCF-recommended SCI Journal",
       "CCF 推荐 EI 国际会议": "CCF-recommended EI Conference",
       "SCI / EI 双检索期刊": "SCI / EI Indexed Journal",
-      "The 13th International Conference on Wireless Algorithms, Systems, and Applications (WASA 2018), Tianjin, China, June 20–22, 2018. (EI检索号: 20182605378471)": "The 13th International Conference on Wireless Algorithms, Systems, and Applications (WASA 2018), Tianjin, China, June 20–22, 2018. (EI Index No.: 20182605378471)",
-      "Mobile Information Systems, vol. 2016, Article ID 7164126, 16 pages, 2016. (SCI检索号: DT3XN, EI检索号: 20163702788454)": "Mobile Information Systems, vol. 2016, Article ID 7164126, 16 pages, 2016. (SCI Index No.: DT3XN, EI Index No.: 20163702788454)",
-      "IEEE Wireless Communications and Networking Conference (WCNC 2014), Istanbul, Turkey, Apr 6–9, 2014. (EI检索号: 20144900274466)": "IEEE Wireless Communications and Networking Conference (WCNC 2014), Istanbul, Turkey, Apr 6–9, 2014. (EI Index No.: 20144900274466)",
-
-      // 教学
+      "▸ 研究摘要与数据验证": "▸ Abstract & Dataset Validation",
+      "结合循环神经网络与位置兴趣挖掘建模用户下一跳兴趣点推荐，综合考虑时间、地点与好友倾向等上下文特征，在格瓦拉数据集上验证了算法的准确性与有效性。": "Models next-POI recommendation via RNNs and location-interest mining over temporal, spatial, and social context, validated on the Jiepang/Gowalla-style check-in dataset.",
+      "从用户位置签到与社交关系出发，结合 Topic Model 与 Auto Encoder 对签到数据进行分析，实现面向位置兴趣的移动社交网络地理社群划分。": "Combines Topic Models and Auto Encoders on check-in and social data for location-interest-aware community detection in mobile social networks.",
+      "构建时空主题模型刻画用户位置兴趣上下文场景，并结合监督学习预测下一跳兴趣点；基于格瓦拉数据集的实验证实了方法的有效性。": "Uses spatio-temporal topic models for location-interest context and supervised learning for next-POI prediction, validated on check-in data.",
+      "采用随机游走模型在热门区域部署分布式缓存服务器并推送位置相关数据，在达到 K-匿名隐私保护的同时兼顾高覆盖率、高缓存命中率与低通信开销。": "Uses random-walk distributed cache pushing in popular areas to achieve K-anonymity location privacy with high coverage, high hit rate, and low overhead.",
       "云上教学改革与云计算技术栈": "Cloud-based Teaching Reform & Cloud Tech Stack",
-      "将云原生开发环境引入高校编程课堂，获教育部产学合作协同育人项目立项并在全国计算机教育大会作专题报告。": "Bringing cloud-native development environments into university programming classrooms; the project was approved by the MOE Industry-Academia Collaborative Education Program and reported at the National Computer Education Conference.",
-      "项目主持 (2021.09–2023.09)": "Project Lead (Sep 2021 – Sep 2023)",
+      "将云原生开发环境引入高校编程课堂，获教育部产学合作协同育人项目立项并在全国计算机教育大会作专题报告。": "Bringing cloud-native development environments into university programming classrooms; approved by the MOE Industry-Academia Collaborative Education Program and featured at the National Computer Education Conference.",
+      "学生评教 4.89 / 5.00 · 已结题": "Eval 4.89 / 5.00 · Completed",
       "项目编号: CCS54WHZ421029614606018": "Project No.: CCS54WHZ421029614606018",
       "教育部产学合作协同育人项目：《面向对象编程基础》阿里云平台课程建设": "MOE Industry-Academia Collaborative Education Project: Alibaba Cloud Course Development for “Object-Oriented Programming Fundamentals”",
-      "联合阿里云计算有限公司开展课程建设，构建基于云端 ECS、Cloud Shell、WebIDE 与 QT 图形界面的全流程 C++ 实践教学体系，惠及校内选课与 B 站慕课旁听学子。": "Course development with Alibaba Cloud, building a full-workflow C++ hands-on teaching system on cloud ECS, Cloud Shell, WebIDE, and Qt GUIs, serving both enrolled students and open MOOC learners on Bilibili.",
+      "联合阿里云计算有限公司开展课程建设，构建基于云端 ECS、Cloud Shell、WebIDE 与 QT 图形界面的全流程 C++ 实践教学体系（已顺利结题，学生评教 4.89/5.00），惠及校内选课与 B 站慕课旁听学子。": "Course development with Alibaba Cloud building a full-workflow C++ teaching system on ECS, Cloud Shell, WebIDE, and Qt GUIs (completed, 4.89/5.00 student evaluation), serving enrolled students and Bilibili MOOC learners.",
       "2023 课程主页 ↗": "2023 Course Page ↗",
       "2022 主页 ↗": "2022 Page ↗",
       "2021 主页 ↗": "2021 Page ↗",
       "阿里云实验平台 ↗": "Alibaba Cloud Lab Platform ↗",
       "教育部主办 · 第三届计算机教育大会": "Hosted by MOE · 3rd Computer Education Conference",
       "《面向对象编程基础》的云上教学实践初探（云计算分论坛报告）": "Cloud-based Teaching Practice for “Object-Oriented Programming Fundamentals” (Cloud Computing Sub-forum Talk)",
-      "受邀在第三届计算机教育大会云计算分论坛分享云端实验环境与工程化编程教学经验；同步在 B 站（dudedaxue）公开完整课程视频与 Gitee 开源代码仓。": "Invited to the Cloud Computing Sub-forum of the 3rd Computer Education Conference to share experience on cloud lab environments and engineering-oriented programming teaching; full course videos and the open-source code repository are public on Bilibili (dudedaxue) and Gitee.",
+      "受邀在第三届计算机教育大会云计算分论坛分享云端实验环境与工程化编程教学经验；同步在 B 站（dudedaxue）公开完整课程视频与 Gitee 开源代码仓。": "Invited to the Cloud Computing Sub-forum of the 3rd Computer Education Conference; full course videos and open-source code are available on Bilibili (dudedaxue) and Gitee.",
       "B站课程回放频道 ↗": "Bilibili Course Channel ↗",
       "Gitee 课程代码库 ↗": "Gitee Course Repository ↗",
       "Github 课程代码库 ↗": "Github Course Repository ↗",
+      "教学竞赛荣誉": "Teaching Competition Honors",
+      "双创与学科竞赛指导": "Innovation & Competition Advising",
+      "班级与课程育人": "Mentorship & Teaching",
+      "🌱 育人成果、竞赛指导与校内任职": "🌱 Mentorship, Competitions & Academic Roles",
+      "教师教学竞赛：获南京大学第一届、第二届教师教学竞赛优秀奖。": "<strong>Teaching Competitions:</strong> Excellence Award in the 1st and 2nd Nanjing University Faculty Teaching Competitions.",
+      "学科与量化竞赛：指导学生获基金公司全球量化竞赛金奖、学院“学实杯”优秀奖。": "<strong>Academic &amp; Quant Competitions:</strong> Advised students to win the Gold Award in a fund company's Global Quantitative Competition and the Excellence Award in the School's \u201cXueshi Cup\u201d.",
+      "大创项目结项：绿色金融省级大创顺利结项；累计结项多个省级与校级大创项目（涵盖无人机系列与量化系列）。": "<strong>Undergraduate Innovation Projects:</strong> Successfully completed a provincial-level Green Finance innovation project, along with multiple provincial- and university-level projects (spanning UAV and quantitative series).",
+      "班主任与授课履历：担任金融工程班主任与本科生新生导师，并具备夜大 C++、数据结构、Java 程序设计授课经历。": "<strong>Advising &amp; Teaching Experience:</strong> Served as Homeroom Advisor for Financial Engineering and Undergraduate Freshman Mentor; also taught evening-school courses in C++, Data Structures, and Java Programming.",
       "🏅 阿里云云计算与人工智能认证矩阵（5 项官方认证）": "🏅 Alibaba Cloud Certification Matrix (5 Official Certifications)",
       "阿里云云计算 Serverless 技术架构师培训证书": "Alibaba Cloud Serverless Technical Architect Training Certificate",
       "阿里云云原生数据库 PolarDB 数仓 ADB 师资培训证书": "Alibaba Cloud PolarDB & AnalyticDB Instructor Training Certificate",
       "阿里云天池 AI 实训平台师资培训证书": "Alibaba Cloud Tianchi AI Platform Instructor Training Certificate",
       "阿里云产学合作协同育人计划师资培训证书": "Alibaba Cloud Industry-Academia Collaborative Education Instructor Certificate",
       "阿里云钉钉宜搭低代码开发师资培训证书": "Alibaba Cloud DingTalk Yida Low-code Development Instructor Certificate",
-
-      // 开源与无线电
       "开源社区、AI 工具与业余无线电矩阵": "Open Source, AI Tools & Amateur Radio",
-      "从高校开源镜像站服务，到 AI 赋能教育，再到跨越电离层的全球无线电通联与地理可视化。": "From university open-source mirror services to AI-enabled education, and on to worldwide radio contacts across the ionosphere with geographic visualization.",
+      "从高校开源镜像站服务，到 AI 赋能教育，再到跨越电离层的全球无线电通联与地理可视化。": "From university open-source mirror services to AI-enabled education, and on to worldwide radio contacts across the ionosphere.",
       "开源基础设施": "Open Source Infrastructure",
       "2018 发起创建": "Founded in 2018",
       "南京大学开源镜像站 帮助文档": "NJU Open Source Mirror Documentation",
-      "带领南大计算机系党支部发起的开源服务群众项目，提供 Ubuntu、Arch、Debian、PyPI、Docker 等数十种主流开源软件镜像源详尽配置文档。": "An open-source community service project initiated by the NJU Computer Science Party branch, providing detailed mirrors configuration docs for dozens of mainstream projects — Ubuntu, Arch, Debian, PyPI, Docker and more.",
+      "带领南大计算机系党支部发起的开源服务群众项目，提供 Ubuntu、Arch、Debian、PyPI、Docker 等数十种主流开源软件镜像源详尽配置文档。": "An open-source community service project initiated by the NJU Computer Science Party branch with mirror guides for Ubuntu, Arch, Debian, PyPI, Docker, and more.",
       "镜像帮助文档 ↗": "Mirror Help Docs ↗",
       "效率工具": "Productivity Tool",
       "AI 教育工具箱 (ai.chenming.hk)": "AI Education Toolkit (ai.chenming.hk)",
-      "面向师生与科研工作者的生成式人工智能教育辅助平台，集成智能备课、编程答疑与学术效率工作流，探索大语言模型在高等教育中的深度应用。": "A generative-AI teaching assistant platform for students, teachers, and researchers, integrating smart lesson prep, programming Q&A, and academic productivity workflows to explore deep LLM applications in higher education.",
+      "面向师生与科研工作者的生成式人工智能教育辅助平台，集成智能备课、编程答疑与学术效率工作流，探索大语言模型在高等教育中的深度应用。": "Generative-AI teaching assistant platform for students, teachers, and researchers.",
       "访问 AI 工具箱 ↗": "Visit AI Toolkit ↗",
       "移动应用 App": "Mobile App",
       "QTH 梅登黑德定位": "QTH Maidenhead Locator",
       "极速全球地图 · QTH 定位 App": "Instant Global Map · QTH Locator App",
-      "专为户外探险与无线电通联打造的轻量化地理定位应用，支持全球主要城市秒级飞行视角、实时经纬度、梅登黑德网格（QTH）、CQ/ITU 分区查询与离线/在线切换。": "A lightweight geolocation app built for outdoor exploration and radio contacts, with one-second fly-to views of major world cities, live latitude/longitude, Maidenhead grid (QTH), CQ/ITU zone lookup, and offline/online switching.",
+      "专为户外探险与无线电通联打造的轻量化地理定位应用，支持全球主要城市秒级飞行视角、实时经纬度、梅登黑德网格（QTH）、CQ/ITU 分区查询与离线/在线切换。": "Lightweight geolocation app for outdoor exploration and radio contacts with Maidenhead grid (QTH) lookup.",
       "App 下载页 ↗": "App Download ↗",
       "在线 Web 版 ↗": "Online Web Version ↗",
+      "呼号 Callsign: BA4VDC & VR2UJN": "Callsign: BA4VDC & VR2UJN",
       "数据可视化与通联日志": "Data Visualization & QSO Log",
       "📡 业余无线电全球通联数字平台 (qso.cqcq.hk)": "📡 Amateur Radio Global QSO Platform (qso.cqcq.hk)",
-      "自主研发的业余无线电通联日志分析与地理可视化系统。截至目前累计记录 <strong>4,420+</strong> 条通联（覆盖 146 个通联日），支持多频段（MHz）叠加柱状图、GitHub 风格通联日期热力图及全球 QSO 空间连线地图。": "A self-developed QSO log analysis and geographic visualization system. It has logged <strong>4,420+</strong> contacts across 146 operating days, with multi-band (MHz) stacked bar charts, a GitHub-style QSO date heatmap, and a global QSO connection map.",
+      "自主研发的业余无线电通联日志分析与地理可视化系统。截至目前累计记录 <strong>4,420+</strong> 条通联（覆盖 146 个通联日），支持多频段（MHz）叠加柱状图、GitHub 风格通联日期热力图及全球 QSO 空间连线地图。": "Self-developed QSO log analysis and geographic visualization system with <strong>4,420+</strong> contacts across 146 operating days.",
       "🌍 全球通联世界地图 ↗": "🌍 Global QSO World Map ↗",
       "📊 通联日志日期×频段图表 ↗": "📊 QSO Log: Date × Band Charts ↗",
       "🧭 全球 QTH 卫星地图 ↗": "🧭 Global QTH Satellite Map ↗",
       "📻 QRZ 国际呼号档案 (BA4VDC) ↗": "📻 QRZ Callsign Profile (BA4VDC) ↗",
-
-      // 摄影
       "光影叙事与人文记录": "Visual Storytelling & Humanist Records",
-      "代码与公式之外，用全画幅定焦与无人机镜头定格时代面孔与城市记忆。": "Beyond code and formulas: full-frame primes and drone lenses framing the faces of our time and the memory of cities.",
+      "代码与公式之外，用全画幅定焦与无人机镜头定格时代面孔与城市记忆。": "Beyond code and formulas: full-frame primes and drone lenses framing faces and city memories.",
       "📷 毒德大学 &「100 校友人像摄影计划」": "📷 Dudedaxue & the “100 Alumni Portrait Project”",
-      "创立个人摄影品牌「毒德大学（dudedaxue.com）」，作品涵盖校区无人机航拍、天文望远镜深空摄影、人文纪实与美食光影。同时发起「100 校友人像摄影计划」，用镜头记录百位南大校友的青春与故事。": "Founder of the personal photography brand Dudedaxue (dudedaxue.com), with work spanning campus drone aerials, deep-sky astrophotography, humanist documentary, and food photography. Also initiated the “100 Alumni Portrait Project”, recording the youth and stories of a hundred NJU alumni through the lens.",
+      "创立个人摄影品牌「毒德大学（dudedaxue.com）」，作品涵盖校区无人机航拍、天文望远镜深空摄影、人文纪实与美食光影。同时发起「100 校友人像摄影计划」，用镜头记录百位南大校友的青春与故事。": "Founder of Dudedaxue (dudedaxue.com) and initiator of the “100 Alumni Portrait Project”.",
       "100 校友人像摄影计划 ↗": "100 Alumni Portrait Project ↗",
       "毒德大学摄影博客 ↗": "Dudedaxue Photo Blog ↗",
       "# 100校友人像计划": "# 100 Alumni Portrait Project",
@@ -999,13 +1065,11 @@
       "# 南大记忆": "# NJU Memories",
       "# 城市与人文纪实": "# Urban & Humanist Documentary",
       "# 全画幅人像定焦": "# Full-frame Portrait Primes",
-
-      // 页脚
+      "# 网球二级裁判": "# Level-2 Tennis Umpire",
       "联系邮箱：": "Email: ",
       "学术主页：": "Academic Homepage: "
     };
 
-    // 原文为英文、需要切回中文的少量元素
     const I18N_ZH = {
       "Academic & Honors": "学术与荣誉",
       "Teaching & Cloud Ecosystem": "教学与云生态",
@@ -1015,13 +1079,12 @@
       "NJU Mirrors ↗": "南大镜像站 ↗"
     };
 
-
-    // 繁体中文词条（由简体文案离线转换生成，无运行时依赖）
     const I18N_TW = {
       "陈明博士 · Portfolio": "陳明博士 · Portfolio",
       "科研与荣誉": "科研與榮譽",
       "教学与云计算": "教學與雲計算",
       "开源与无线电": "開源與無線電",
+      "光影人文": "光影人文",
       "🏆 江苏省双创博士人才项目入选者 · 南京大学计算机系博士": "🏆 江蘇省雙創博士人才項目入選者 · 南京大學計算機系博士",
       "探索计算边界，<br><span>连接云端教学与无线电波</span>": "探索計算邊界，<br><span>連接雲端教學與無線電波</span>",
       "专注于移动社交网络、位置隐私保护与深度学习推荐算法研究；深耕《面向对象编程基础》云上教学改革与 AI 教育工具研发；同时是一位开源基础设施建设者、业余无线电爱好者（BA4VDC）与「毒德大学」摄影人。": "專注於移動社交網絡、位置隱私保護與深度學習推薦算法研究；深耕《面向對象編程基礎》雲上教學改革與 AI 教育工具研發；同時是一位開源基礎設施建設者、業餘無線電愛好者（BA4VDC）與「毒德大學」攝影人。",
@@ -1031,31 +1094,32 @@
       "CCF 推荐 / SCI / EI 一作核心论文": "CCF 推薦 / SCI / EI 一作核心論文",
       "5 项": "5 項",
       "阿里云云计算与 AI 师资/架构认证": "阿里雲雲計算與 AI 師資/架構認證",
-      "业余无线电全球通联日志记录": "業餘無線電全球通聯日誌記錄",
-      "开源镜像站 帮助文档": "開源鏡像站 幫助文檔",
+      "开源镜像站   帮助文档": "開源鏡像站 幫助文檔",
       "开源服务群众项目": "開源服務群眾項目",
-      "「100校友人像摄影计划」光影档案）": "「100校友人像攝影計劃」光影檔案）",
       "「100校友人像摄影计划」光影档案": "「100校友人像攝影計劃」光影檔案",
       "个人摄影品牌 毒德大学（dudedaxue.com）": "個人攝影品牌 毒德大學（dudedaxue.com）",
       "科研成果与人才荣誉": "科研成果與人才榮譽",
       "聚焦移动群智感知、位置隐私保护（K-匿名与分布式缓存推送）及基于循环神经网络的兴趣点（POI）推荐。": "聚焦移動群智感知、位置隱私保護（K-匿名與分佈式緩存推送）及基於循環神經網絡的興趣點（POI）推薦。",
       "省级高层次人才项目": "省級高層次人才項目",
       "产学研创新": "產學研創新",
+      "项目编号: JSSCBS20220008": "項目編號: JSSCBS20220008",
       "江苏省“双创博士”人才项目": "江蘇省“雙創博士”人才項目",
-      "入选江苏省高层次创新创业人才引进计划（双创博士），致力于推动云计算、人工智能与移动互联网核心技术的科研转化与产业落地。": "入選江蘇省高層次創新創業人才引進計劃（雙創博士），致力於推動雲計算、人工智能與移動互聯網核心技術的科研轉化與產業落地。",
-      "呼号 Callsign: BA4VDC & VR2UJN": "呼號 Callsign: BA4VDC & VR2UJN",
+      "入选江苏省高层次创新创业人才引进计划（双创博士，项目编号：JSSCBS20220008），致力于推动云计算、人工智能与移动互联网核心技术的科研转化与产业落地。": "入選江蘇省高層次創新創業人才引進計劃（雙創博士，項目編號：JSSCBS20220008），致力於推動雲計算、人工智能與移動互聯網核心技術的科研轉化與產業落地。",
+      "第一作者": "第一作者",
       "CCF 推荐 SCI 期刊": "CCF 推薦 SCI 期刊",
       "CCF 推荐 EI 国际会议": "CCF 推薦 EI 國際會議",
       "SCI / EI 双检索期刊": "SCI / EI 雙檢索期刊",
-      "The 13th International Conference on Wireless Algorithms, Systems, and Applications (WASA 2018), Tianjin, China, June 20–22, 2018. (EI检索号: 20182605378471)": "The 13th International Conference on Wireless Algorithms, Systems, and Applications (WASA 2018), Tianjin, China, June 20–22, 2018. (EI檢索號: 20182605378471)",
-      "Mobile Information Systems, vol. 2016, Article ID 7164126, 16 pages, 2016. (SCI检索号: DT3XN, EI检索号: 20163702788454)": "Mobile Information Systems, vol. 2016, Article ID 7164126, 16 pages, 2016. (SCI檢索號: DT3XN, EI檢索號: 20163702788454)",
-      "IEEE Wireless Communications and Networking Conference (WCNC 2014), Istanbul, Turkey, Apr 6–9, 2014. (EI检索号: 20144900274466)": "IEEE Wireless Communications and Networking Conference (WCNC 2014), Istanbul, Turkey, Apr 6–9, 2014. (EI檢索號: 20144900274466)",
+      "▸ 研究摘要与数据验证": "▸ 研究摘要與數據驗證",
+      "结合循环神经网络与位置兴趣挖掘建模用户下一跳兴趣点推荐，综合考虑时间、地点与好友倾向等上下文特征，在格瓦拉数据集上验证了算法的准确性与有效性。": "結合循環神經網絡與位置興趣挖掘建模用戶下一跳興趣點推薦，綜合考慮時間、地點與好友傾向等上下文特徵，在格瓦拉數據集上驗證了算法的準確性與有效性。",
+      "从用户位置签到与社交关系出发，结合 Topic Model 与 Auto Encoder 对签到数据进行分析，实现面向位置兴趣的移动社交网络地理社群划分。": "從用戶位置簽到與社交關係出發，結合 Topic Model 與 Auto Encoder 對簽到數據進行分析，實現面向位置興趣的移動社交網絡地理社群劃分。",
+      "构建时空主题模型刻画用户位置兴趣上下文场景，并结合监督学习预测下一跳兴趣点；基于格瓦拉数据集的实验证实了方法的有效性。": "構建時空主題模型刻畫用戶位置興趣上下文場景，並結合監督學習預測下一跳興趣點；基於格瓦拉數據集的實驗證實了方法的有效性。",
+      "采用随机游走模型在热门区域部署分布式缓存服务器并推送位置相关数据，在达到 K-匿名隐私保护的同时兼顧高覆盖率、高缓存命中率与低通信开销。": "採用隨機遊走模型在熱門區域部署分佈式緩存服務器並推送位置相關數據，在達到 K-匿名隱私保護的同時兼顧高覆蓋率、高緩存命中率與低通信開銷。",
       "云上教学改革与云计算技术栈": "雲上教學改革與雲計算技術棧",
       "将云原生开发环境引入高校编程课堂，获教育部产学合作协同育人项目立项并在全国计算机教育大会作专题报告。": "將雲原生開發環境引入高校編程課堂，獲教育部產學合作協同育人項目立項並在全國計算機教育大會作專題報告。",
-      "项目主持 (2021.09–2023.09)": "項目主持 (2021.09–2023.09)",
+      "学生评教 4.89 / 5.00 · 已结题": "學生評教 4.89 / 5.00 · 已結題",
       "项目编号: CCS54WHZ421029614606018": "項目編號: CCS54WHZ421029614606018",
       "教育部产学合作协同育人项目：《面向对象编程基础》阿里云平台课程建设": "教育部產學合作協同育人項目：《面向對象編程基礎》阿里雲平臺課程建設",
-      "联合阿里云计算有限公司开展课程建设，构建基于云端 ECS、Cloud Shell、WebIDE 与 QT 图形界面的全流程 C++ 实践教学体系，惠及校内选课与 B 站慕课旁听学子。": "聯合阿里雲計算有限公司開展課程建設，構建基於雲端 ECS、Cloud Shell、WebIDE 與 QT 圖形界面的全流程 C++ 實踐教學體系，惠及校內選課與 B 站慕課旁聽學子。",
+      "联合阿里云计算有限公司开展课程建设，构建基于云端 ECS、Cloud Shell、WebIDE 与 QT 图形界面的全流程 C++ 实践教学体系（已顺利结题，学生评教 4.89/5.00），惠及校内选课与 B 站慕课旁听学子。": "聯合阿里雲計算有限公司開展課程建設，構建基於雲端 ECS、Cloud Shell、WebIDE 與 QT 圖形界面的全流程 C++ 實踐教學體系（已順利結題，學生評教 4.89/5.00），惠及校內選課與 B 站慕課旁聽學子。",
       "2023 课程主页 ↗": "2023 課程主頁 ↗",
       "2022 主页 ↗": "2022 主頁 ↗",
       "2021 主页 ↗": "2021 主頁 ↗",
@@ -1066,6 +1130,14 @@
       "B站课程回放频道 ↗": "B站課程回放頻道 ↗",
       "Gitee 课程代码库 ↗": "Gitee 課程代碼庫 ↗",
       "Github 课程代码库 ↗": "Github 課程代碼庫 ↗",
+      "教学竞赛荣誉": "教學競賽榮譽",
+      "双创与学科竞赛指导": "雙創與學科競賽指導",
+      "班级与课程育人": "班級與課程育人",
+      "🌱 育人成果、竞赛指导与校内任职": "🌱 育人成果、競賽指導與校內任職",
+      "教师教学竞赛：获南京大学第一届、第二届教师教学竞赛优秀奖。": "<strong>教師教學競賽：</strong>獲南京大學第一屆、第二屆教師教學競賽優秀獎。",
+      "学科与量化竞赛：指导学生获基金公司全球量化竞赛金奖、学院“学实杯”优秀奖。": "<strong>學科與量化競賽：</strong>指導學生獲基金公司全球量化競賽金獎、學院“學實杯”優秀獎。",
+      "大创项目结项：绿色金融省级大创顺利结项；累计结项多个省级与校级大创项目（涵盖无人机系列与量化系列）。": "<strong>大創項目結項：</strong>綠色金融省級大創順利結項；累計結項多個省級與校級大創項目（涵蓋無人機系列與量化系列）。",
+      "班主任与授课履历：担任金融工程班主任与本科生新生导师，并具备夜大 C++、数据结构、Java 程序设计授课经历。": "<strong>班主任與授課履歷：</strong>擔任金融工程班主任與本科生新生導師，並具備夜大 C++、數據結構、Java 程序設計授課經歷。",
       "🏅 阿里云云计算与人工智能认证矩阵（5 项官方认证）": "🏅 阿里雲雲計算與人工智能認證矩陣（5 項官方認證）",
       "阿里云云计算 Serverless 技术架构师培训证书": "阿里雲雲計算 Serverless 技術架構師培訓證書",
       "阿里云云原生数据库 PolarDB 数仓 ADB 师资培训证书": "阿里雲雲原生數據庫 PolarDB 數倉 ADB 師資培訓證書",
@@ -1079,13 +1151,17 @@
       "南京大学开源镜像站 帮助文档": "南京大學開源鏡像站 幫助文檔",
       "带领南大计算机系党支部发起的开源服务群众项目，提供 Ubuntu、Arch、Debian、PyPI、Docker 等数十种主流开源软件镜像源详尽配置文档。": "帶領南大計算機系黨支部發起的開源服務群眾項目，提供 Ubuntu、Arch、Debian、PyPI、Docker 等數十種主流開源軟件鏡像源詳盡配置文檔。",
       "镜像帮助文档 ↗": "鏡像幫助文檔 ↗",
+      "效率工具": "效率工具",
+      "AI 教育工具箱 (ai.chenming.hk)": "AI 教育工具箱 (ai.chenming.hk)",
       "面向师生与科研工作者的生成式人工智能教育辅助平台，集成智能备课、编程答疑与学术效率工作流，探索大语言模型在高等教育中的深度应用。": "面向師生與科研工作者的生成式人工智能教育輔助平臺，集成智能備課、編程答疑與學術效率工作流，探索大語言模型在高等教育中的深度應用。",
       "访问 AI 工具箱 ↗": "訪問 AI 工具箱 ↗",
       "移动应用 App": "移動應用 App",
+      "QTH 梅登黑德定位": "QTH 梅登黑德定位",
       "极速全球地图 · QTH 定位 App": "極速全球地圖 · QTH 定位 App",
       "专为户外探险与无线电通联打造的轻量化地理定位应用，支持全球主要城市秒级飞行视角、实时经纬度、梅登黑德网格（QTH）、CQ/ITU 分区查询与离线/在线切换。": "專為戶外探險與無線電通聯打造的輕量化地理定位應用，支持全球主要城市秒級飛行視角、實時經緯度、梅登黑德網格（QTH）、CQ/ITU 分區查詢與離線/在線切換。",
       "App 下载页 ↗": "App 下載頁 ↗",
       "在线 Web 版 ↗": "在線 Web 版 ↗",
+      "呼号 Callsign: BA4VDC & VR2UJN": "呼號 Callsign: BA4VDC & VR2UJN",
       "数据可视化与通联日志": "數據可視化與通聯日誌",
       "📡 业余无线电全球通联数字平台 (qso.cqcq.hk)": "📡 業餘無線電全球通聯數字平臺 (qso.cqcq.hk)",
       "自主研发的业余无线电通联日志分析与地理可视化系统。截至目前累计记录 <strong>4,420+</strong> 条通联（覆盖 146 个通联日），支持多频段（MHz）叠加柱状图、GitHub 风格通联日期热力图及全球 QSO 空间连线地图。": "自主研發的業餘無線電通聯日誌分析與地理可視化系統。截至目前累計記錄 <strong>4,420+</strong> 條通聯（覆蓋 146 個通聯日），支持多頻段（MHz）疊加柱狀圖、GitHub 風格通聯日期熱力圖及全球 QSO 空間連線地圖。",
@@ -1105,6 +1181,7 @@
       "# 南大记忆": "# 南大記憶",
       "# 城市与人文纪实": "# 城市與人文紀實",
       "# 全画幅人像定焦": "# 全畫幅人像定焦",
+      "# 网球二级裁判": "# 網球二級裁判",
       "联系邮箱：": "聯繫郵箱：",
       "学术主页：": "學術主頁：",
       "Academic & Honors": "學術與榮譽",
@@ -1113,7 +1190,7 @@
       "Photography & Humanities": "攝影與人文",
       "NJU Mirrors ↗": "南大鏡像站 ↗",
       "© 2026 陈明博士 (Dr. Ming Chen) · BA4VDC / VR2UJN · 73 de BA4VDC!": "© 2026 陳明博士 (Dr. Ming Chen) · BA4VDC / VR2UJN · 73 de BA4VDC!",
-      "AI + Education": "AI + 教育",
+      "AI + Education": "AI + 教育"
     };
 
     const TEXT_SELECTOR = [
@@ -1133,7 +1210,10 @@
       '.card > div > p',
       '.card-links a',
       '.paper-venue',
+      '.paper-abstract summary',
+      '.paper-abstract p',
       '.cert-badge > div',
+      '.mentorship-list li',
       '.photo-banner p',
       '.photo-banner a',
       '.photo-tag',
@@ -1156,21 +1236,16 @@
       .trim();
 
     let currentLang = 'zh';
-
-    // 兜底：去掉标签后再匹配一次，避免 <br>/<span> 等标记差异导致漏译
     const stripTags = s => s.replace(/<[^>]+>/g, '');
     const plainKey = s => stripTags(s).replace(/\s+/g, ' ').trim();
 
     const EN_PLAIN = {};
     Object.keys(I18N_EN).forEach(k => { EN_PLAIN[plainKey(k)] = I18N_EN[k]; });
-
     const ZH_PLAIN = {};
     Object.keys(I18N_ZH).forEach(k => { ZH_PLAIN[plainKey(k)] = I18N_ZH[k]; });
-
     const TW_PLAIN = {};
     Object.keys(I18N_TW).forEach(k => { TW_PLAIN[plainKey(k)] = I18N_TW[k]; });
 
-    // 首屏大标题含 <br> 与渐变 <span>，单独处理，确保两个分句都能整句切换
     const heroTitle = document.querySelector('.hero h1');
     const heroTitleZh = heroTitle ? heroTitle.innerHTML : '';
     const heroTitleTw = '探索計算邊界，<br><span>連接雲端教學與無線電波</span>';
@@ -1236,7 +1311,6 @@
     fetch('https://100.njuer.org/api/visit', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      // 改用 window.location.href 发送完整网址（包含域名和路径）
       body: JSON.stringify({ page: window.location.href })
     }).catch(() => {});
   </script>

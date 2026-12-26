@@ -343,6 +343,12 @@
       gap: 1.5rem;
     }
 
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.35rem;
+    }
+
     .card {
       background: var(--bg-card);
       border: 1px solid var(--border);
@@ -583,8 +589,14 @@
       margin-top: 2rem;
     }
 
+    @media (max-width: 1120px) {
+      .grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
     @media (max-width: 900px) {
-      .hero, .grid-2, .grid-3, .photo-banner {
+      .hero, .grid-2, .grid-3, .grid-4, .photo-banner {
         grid-template-columns: 1fr;
       }
       .hero {
@@ -855,7 +867,7 @@
       <p class="section-desc">从高校开源镜像站服务，到 AI 赋能教育，再到跨越电离层的全球无线电通联与地理可视化。</p>
     </div>
 
-    <div class="grid-3">
+    <div class="grid-4">
       <div class="card">
         <div>
           <div class="card-icon">🐧</div>
@@ -903,6 +915,23 @@
           <a href="https://qso.cqcq.hk/map.html" target="_blank" rel="noopener">在线 Web 版 ↗</a>
         </div>
       </div>
+
+      <div class="card">
+        <div>
+          <div class="card-icon">📻</div>
+          <div class="tag-group">
+            <span class="badge">移动应用 App</span>
+            <span class="badge badge-gold">中继地图 · VHF/UHF</span>
+          </div>
+          <h3>中继地图 App · 业余无线电中继检索</h3>
+          <p>对标极速全球地图 QTH 定位体验的轻量化中继查询应用，支持本地/全国中继坐标与网格定位、上下行频差、CTCSS/DCS 亚音与 DMR/C4FM 模式检索及离线缓存。</p>
+        </div>
+        <div class="card-links">
+          
+          <a href="https://rptmap.cqcq.hk/rptmapdownload.html" target="_blank" rel="noopener">App 下载页 ↗</a>
+          <a href="https://rptmap.cqcq.hk/" target="_blank" rel="noopener">中继地图 Web ↗</a>
+        </div>
+      </div>
     </div>
 
     <div class="card" style="margin-top: 1.5rem;">
@@ -913,9 +942,10 @@
           <span class="badge badge-teal">数据可视化与通联日志</span>
         </div>
         <h3>📡 业余无线电全球通联数字平台 (qso.cqcq.hk)</h3>
-        <p>自主研发的业余无线电通联日志分析与地理可视化系统。截至目前累计记录 <strong>4,420+</strong> 条通联（覆盖 146 个通联日），支持多频段（MHz）叠加柱状图、GitHub 风格通联日期热力图及全球 QSO 空间连线地图。</p>
+        <p>自主研发的业余无线电通联日志分析与地理可视化系统。截至目前累计记录 <strong>4,670+</strong> 条通联（覆盖 146 个通联日），支持多频段（MHz）叠加柱状图、GitHub 风格通联日期热力图及全球 QSO 空间连线地图。</p>
       </div>
       <div class="card-links">
+        <a href="https://rptmap.cqcq.hk/" target="_blank" rel="noopener">🗺️ REPEATER MAP · 业余无线电中继地图 ↗</a>
         <a href="https://dash.cqcq.hk/" target="_blank" rel="noopener">📈 通联仪表盘 DX Dash ↗</a>
         <a href="https://qso.cqcq.hk/qso_map.html" target="_blank" rel="noopener">🌍 全球通联世界地图 ↗</a>
         <a href="https://qso.cqcq.hk/count.html" target="_blank" rel="noopener">📊 通联日志日期×频段图表 ↗</a>
@@ -1047,10 +1077,15 @@
       "专为户外探险与无线电通联打造的轻量化地理定位应用，支持全球主要城市秒级飞行视角、实时经纬度、梅登黑德网格（QTH）、CQ/ITU 分区查询与离线/在线切换。": "Lightweight geolocation app for outdoor exploration and radio contacts with Maidenhead grid (QTH) lookup.",
       "App 下载页 ↗": "App Download ↗",
       "在线 Web 版 ↗": "Online Web Version ↗",
+      "中继地图 · VHF/UHF": "Relay Map · VHF/UHF",
+      "中继地图 App · 业余无线电中继检索": "Relay Map App · Amateur Radio Repeater Lookup",
+      "对标极速全球地图 QTH 定位体验的轻量化中继查询应用，支持本地/全国中继坐标与网格定位、上下行频差、CTCSS/DCS 亚音与 DMR/C4FM 模式检索及离线缓存。": "Lightweight repeater lookup app matching the QTH Locator experience, with Maidenhead grid positioning, offsets, CTCSS/DCS, DMR/C4FM modes, and offline cache.",
+      "中继地图 Web ↗": "Relay Map Web ↗",
       "呼号 Callsign: BA4VDC & VR2UJN": "Callsign: BA4VDC & VR2UJN",
       "数据可视化与通联日志": "Data Visualization & QSO Log",
       "📡 业余无线电全球通联数字平台 (qso.cqcq.hk)": "📡 Amateur Radio Global QSO Platform (qso.cqcq.hk)",
-      "自主研发的业余无线电通联日志分析与地理可视化系统。截至目前累计记录 <strong>4,420+</strong> 条通联（覆盖 146 个通联日），支持多频段（MHz）叠加柱状图、GitHub 风格通联日期热力图及全球 QSO 空间连线地图。": "Self-developed QSO log analysis and geographic visualization system with <strong>4,420+</strong> contacts across 146 operating days.",
+      "自主研发的业余无线电通联日志分析与地理可视化系统。截至目前累计记录 <strong>4,670+</strong> 条通联（覆盖 146 个通联日），支持多频段（MHz）叠加柱状图、GitHub 风格通联日期热力图及全球 QSO 空间连线地图。": "Self-developed QSO log analysis and geographic visualization system with <strong>4,670+</strong> contacts across 146 operating days.",
+      "🗺️ REPEATER MAP · 业余无线电中继地图 ↗": "🗺️ REPEATER MAP · Amateur Radio Repeater Map ↗",
       "📈 通联仪表盘 DX Dash ↗": "📈 DX Dash ↗",
       "🌍 全球通联世界地图 ↗": "🌍 Global QSO World Map ↗",
       "📊 通联日志日期×频段图表 ↗": "📊 QSO Log: Date × Band Charts ↗",
@@ -1166,10 +1201,15 @@
       "专为户外探险与无线电通联打造的轻量化地理定位应用，支持全球主要城市秒级飞行视角、实时经纬度、梅登黑德网格（QTH）、CQ/ITU 分区查询与离线/在线切换。": "專為戶外探險與無線電通聯打造的輕量化地理定位應用，支持全球主要城市秒級飛行視角、實時經緯度、梅登黑德網格（QTH）、CQ/ITU 分區查詢與離線/在線切換。",
       "App 下载页 ↗": "App 下載頁 ↗",
       "在线 Web 版 ↗": "在線 Web 版 ↗",
+      "中继地图 · VHF/UHF": "中繼地圖 · VHF/UHF",
+      "中继地图 App · 业余无线电中继检索": "中繼地圖 App · 業餘無線電中繼檢索",
+      "对标极速全球地图 QTH 定位体验的轻量化中继查询应用，支持本地/全国中继坐标与网格定位、上下行频差、CTCSS/DCS 亚音与 DMR/C4FM 模式检索及离线缓存。": "對標極速全球地圖 QTH 定位體驗的輕量化中繼查詢應用，支持本地/全國中繼座標與網格定位、上下行頻差、CTCSS/DCS 亞音與 DMR/C4FM 模式檢索及離線緩存。",
+      "中继地图 Web ↗": "中繼地圖 Web ↗",
       "呼号 Callsign: BA4VDC & VR2UJN": "呼號 Callsign: BA4VDC & VR2UJN",
       "数据可视化与通联日志": "數據可視化與通聯日誌",
       "📡 业余无线电全球通联数字平台 (qso.cqcq.hk)": "📡 業餘無線電全球通聯數字平臺 (qso.cqcq.hk)",
-      "自主研发的业余无线电通联日志分析与地理可视化系统。截至目前累计记录 <strong>4,420+</strong> 条通联（覆盖 146 个通联日），支持多频段（MHz）叠加柱状图、GitHub 风格通联日期热力图及全球 QSO 空间连线地图。": "自主研發的業餘無線電通聯日誌分析與地理可視化系統。截至目前累計記錄 <strong>4,420+</strong> 條通聯（覆蓋 146 個通聯日），支持多頻段（MHz）疊加柱狀圖、GitHub 風格通聯日期熱力圖及全球 QSO 空間連線地圖。",
+      "自主研发的业余无线电通联日志分析与地理可视化系统。截至目前累计记录 <strong>4,670+</strong> 条通联（覆盖 146 个通联日），支持多频段（MHz）叠加柱状图、GitHub 风格通联日期热力图及全球 QSO 空间连线地图。": "自主研發的業餘無線電通聯日誌分析與地理可視化系統。截至目前累計記錄 <strong>4,670+</strong> 條通聯（覆蓋 146 個通聯日），支持多頻段（MHz）疊加柱狀圖、GitHub 風格通聯日期熱力圖及全球 QSO 空間連線地圖。",
+      "🗺️ REPEATER MAP · 业余无线电中继地图 ↗": "🗺️ REPEATER MAP · 業餘無線電中繼地圖 ↗",
       "📈 通联仪表盘 DX Dash ↗": "📈 通聯儀表盤 DX Dash ↗",
       "🌍 全球通联世界地图 ↗": "🌍 全球通聯世界地圖 ↗",
       "📊 通联日志日期×频段图表 ↗": "📊 通聯日誌日期×頻段圖表 ↗",

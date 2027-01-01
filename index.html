@@ -646,7 +646,7 @@
       <nav class="nav-links">
         <a href="#research" class="hide-mobile">科研与荣誉</a>
         <a href="#teaching" class="hide-mobile">教学与云计算</a>
-        <a href="#projects" class="hide-mobile">开源与无线电</a>
+        <a href="#projects" class="hide-mobile">开源社区、AI 工具与业余无线电矩阵</a>
         <a href="#photography" class="hide-mobile">光影人文</a>
         <div class="nav-actions">
           <div class="lang-switch" role="group" aria-label="界面语言 / Language">
@@ -862,12 +862,12 @@
 
   <section id="projects">
     <div class="section-header">
-      <span class="section-tag">Open Source & Geek Projects</span>
+      <span class="section-tag">Open Source · AI · Radio · OM92</span>
       <h2 class="section-title">开源社区、AI 工具与业余无线电矩阵</h2>
-      <p class="section-desc">从高校开源镜像站服务，到 AI 赋能教育，再到跨越电离层的全球无线电通联与地理可视化。</p>
+      <p class="section-desc">开源社区、AI 工具与业余无线电矩阵——涵盖高校镜像站、AI 教育工具箱、Void Link 工具套件专题与全球通联平台。</p>
     </div>
 
-    <div class="grid-4">
+    <div class="grid-2">
       <div class="card">
         <div>
           <div class="card-icon">🐧</div>
@@ -897,6 +897,33 @@
         </div>
         <div class="card-links">
           <a href="https://ai.chenming.hk" target="_blank" rel="noopener">访问 AI 工具箱 ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div id="radio-toolkit" style="margin-top: 2.25rem; padding: 1.75rem; border: 1px solid var(--border); border-radius: 18px; background: var(--bg-secondary); box-shadow: var(--shadow);">
+      <div style="margin-bottom: 1.35rem;">
+        <span class="section-tag">Special Topic · Amateur Radio Toolkit</span>
+        <h3 style="font-size: 1.45rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.25rem;">业余无线电工具套件专题</h3>
+        <p style="color: var(--text-secondary); font-size: 0.95rem; margin: 0;">围绕户外架台（POTA/SOTA）、车载电台、业余卫星追踪与通联日志分析打造的轻量级跨平台工具矩阵。</p>
+      </div>
+
+<div class="grid-4">
+      <div class="card">
+        <div>
+          <div class="card-icon">🧰</div>
+          <div class="tag-group">
+            <span class="badge badge-gold">跨平台套件</span>
+            <span class="badge badge-teal">Void Link · POTA/SOTA</span>
+          </div>
+          <h3>Void Link · 业余无线电工具套件</h3>
+          <p>专为户外通联（POTA/SOTA）、车载电台与卫星追踪打造的轻量级跨平台应用套件，一站式集成 WORLD MAP QTH 网格定位、REPEATER MAP 中继台检索与 SAT-TRACKER 过境仰角及多普勒频移引导，支持 Web/iOS、Windows 与 Android 多端下载。</p>
+        </div>
+        <div class="card-links">
+          <a href="https://apps.cqcq.hk/" target="_blank" rel="noopener">app套件列表 apps.cqcq.hk ↗</a>
+          <a href="https://qso.cqcq.hk/map.html" target="_blank" rel="noopener">WORLD MAP QTH ↗</a>
+          <a href="https://rptmap.cqcq.hk" target="_blank" rel="noopener">REPEATER MAP ↗</a>
+          <a href="https://rptmap.cqcq.hk/sat" target="_blank" rel="noopener">SAT-TRACKER ↗</a>
         </div>
       </div>
 
@@ -949,7 +976,7 @@
       </div>
     </div>
 
-    <div class="card" style="margin-top: 1.5rem;">
+<div class="card" style="margin-top: 1.5rem;">
       <div>
         <div class="tag-group">
           <span class="badge badge-gold">呼号 Callsign: BA4VDC & VR2UJN</span>
@@ -960,6 +987,7 @@
         <p>自主研发的业余无线电通联日志分析与地理可视化系统。截至目前累计记录 <strong>4,670+</strong> 条通联（覆盖 146 个通联日），支持多频段（MHz）叠加柱状图、GitHub 风格通联日期热力图及全球 QSO 空间连线地图。</p>
       </div>
       <div class="card-links">
+        <a href="https://apps.cqcq.hk/" target="_blank" rel="noopener">🧰 Void Link工具套件 · apps.cqcq.hk ↗</a>
         <a href="https://rptmap.cqcq.hk/" target="_blank" rel="noopener">🗺️ REPEATER MAP · 业余无线电中继地图 ↗</a>
         <a href="https://rptmap.cqcq.hk/sat/" target="_blank" rel="noopener">🛸 卫星雷达 · 业余无线电卫星追踪 ↗</a>
         <a href="https://rptmap.cqcq.hk/sat/satdownload" target="_blank" rel="noopener">📲 卫星雷达 App 下载页 ↗</a>
@@ -972,7 +1000,10 @@
         <a href="https://qsl.cqcq.hk/get/" target="_blank" rel="noopener">🎫 QSL 卡片查询与领取 ↗</a>
       </div>
     </div>
+    </div>
   </section>
+
+
 
   <section id="photography">
     <div class="section-header">
@@ -1012,6 +1043,13 @@
     const htmlEl = document.documentElement;
 
     const I18N_EN = {
+      "Open Source · AI · Radio · OM92": "Open Source · AI · Radio · OM92",
+      "开源社区、AI 工具与业余无线电矩阵": "Open Source Community, AI Tools & Amateur Radio Matrix",
+      "开源社区、AI 工具与业余无线电矩阵——涵盖高校镜像站、AI 教育工具箱、Void Link 工具套件专题与全球通联平台。": "Open-source community, AI tools, and amateur radio matrix—spanning university mirrors, the AI education toolkit, the Void Link special topic, and the global QSO platform.",
+      "业余无线电工具套件专题": "Amateur Radio Toolkit Feature",
+      "围绕户外架台（POTA/SOTA）、车载电台、业余卫星追踪与通联日志分析打造的轻量级跨平台工具矩阵。": "A lightweight cross-platform toolkit built for portable operations (POTA/SOTA), mobile rigs, satellite tracking, and QSO log analytics.",
+      "app套件列表 apps.cqcq.hk ↗": "App Suite apps.cqcq.hk ↗",
+      "🧰 Void Link工具套件 · apps.cqcq.hk ↗": "🧰 Void Link Toolkit · apps.cqcq.hk ↗",
       "陈明博士 · Portfolio": "Dr. Ming Chen · Portfolio",
       "科研与荣誉": "Research & Honors",
       "教学与云计算": "Teaching & Cloud",
@@ -1102,6 +1140,9 @@
       "卫星雷达 · 业余无线电卫星追踪": "Satellite Radar · Amateur Radio Satellite Tracker",
       "面向业余卫星通联与手持八木架台操作的轻量化卫星雷达应用，支持过境窗口预测、方位/仰角实时指引与多端安装包获取。": "Lightweight satellite radar app for amateur satellite contacts and handheld Yagi operations, with pass prediction, real-time az/el guidance, and multi-platform builds.",
       "卫星雷达 Web ↗": "Satellite Radar Web ↗",
+      "跨平台套件": "Cross-Platform Suite",
+      "Void Link · 业余无线电工具套件": "Void Link · Amateur Radio Toolkit",
+      "专为户外通联（POTA/SOTA）、车载电台与卫星追踪打造的轻量级跨平台应用套件，一站式集成 WORLD MAP QTH 网格定位、REPEATER MAP 中继台检索与 SAT-TRACKER 过境仰角及多普勒频移引导，支持 Web/iOS、Windows 与 Android 多端下载。": "Lightweight cross-platform toolkit designed for portable operations (POTA/SOTA), mobile rigs, and satellite tracking, integrating WORLD MAP QTH, REPEATER MAP, and SAT-TRACKER with pass elevation and Doppler shift guidance across Web/iOS, Windows, and Android.",
       "🛸 卫星雷达 · 业余无线电卫星追踪 ↗": "🛸 Satellite Radar · Amateur Radio Satellite Tracker ↗",
       "📲 卫星雷达 App 下载页 ↗": "📲 Satellite Radar App Download ↗",
       "呼号 Callsign: BA4VDC & VR2UJN": "Callsign: BA4VDC & VR2UJN",
@@ -1134,6 +1175,8 @@
     };
 
     const I18N_ZH = {
+      "Open Source & AI Tools": "开源与 AI 工具",
+      "Amateur Radio Toolkit": "业余无线电工具套件",
       "Academic & Honors": "学术与荣誉",
       "Teaching & Cloud Ecosystem": "教学与云生态",
       "Open Source & Geek Projects": "开源与极客项目",
@@ -1143,6 +1186,13 @@
     };
 
     const I18N_TW = {
+      "Open Source · AI · Radio · OM92": "Open Source · AI · Radio · OM92",
+      "开源社区、AI 工具与业余无线电矩阵": "開源社區、AI 工具與業餘無線電矩陣",
+      "开源社区、AI 工具与业余无线电矩阵——涵盖高校镜像站、AI 教育工具箱、Void Link 工具套件专题与全球通联平台。": "開源社區、AI 工具與業餘無線電矩陣——涵蓋高校鏡像站、AI 教育工具箱、Void Link 工具套件專題與全球通聯平臺。",
+      "业余无线电工具套件专题": "業餘無線電工具套件專題",
+      "围绕户外架台（POTA/SOTA）、车载电台、业余卫星追踪与通联日志分析打造的轻量级跨平台工具矩阵。": "圍繞戶外架台（POTA/SOTA）、車載電台、業餘衛星追蹤與通聯日誌分析打造的輕量級跨平台工具矩陣。",
+      "app套件列表 apps.cqcq.hk ↗": "app套件列表 apps.cqcq.hk ↗",
+      "🧰 Void Link工具套件 · apps.cqcq.hk ↗": "🧰 Void Link工具套件 · apps.cqcq.hk ↗",
       "陈明博士 · Portfolio": "陳明博士 · Portfolio",
       "科研与荣誉": "科研與榮譽",
       "教学与云计算": "教學與雲計算",
@@ -1232,6 +1282,9 @@
       "卫星雷达 · 业余无线电卫星追踪": "衛星雷達 · 業餘無線電衛星追蹤",
       "面向业余卫星通联与手持八木架台操作的轻量化卫星雷达应用，支持过境窗口预测、方位/仰角实时指引与多端安装包获取。": "面向業餘衛星通聯與手持八木架台操作的輕量化衛星雷達應用，支持過境窗口預測、方位/仰角實時指引與多端安裝包獲取。",
       "卫星雷达 Web ↗": "衛星雷達 Web ↗",
+      "跨平台套件": "跨平台套件",
+      "Void Link · 业余无线电工具套件": "Void Link · 業餘無線電工具套件",
+      "专为户外通联（POTA/SOTA）、车载电台与卫星追踪打造的轻量级跨平台应用套件，一站式集成 WORLD MAP QTH 网格定位、REPEATER MAP 中继台检索与 SAT-TRACKER 过境仰角及多普勒频移引导，支持 Web/iOS、Windows 与 Android 多端下载。": "專為戶外通聯（POTA/SOTA）、車載電台與衛星追蹤打造的輕量級跨平台應用套件，一站式集成 WORLD MAP QTH 網格定位、REPEATER MAP 中繼台檢索與 SAT-TRACKER 過境仰角及多普勒頻移引導，支持 Web/iOS、Windows 與 Android 多端下載。",
       "🛸 卫星雷达 · 业余无线电卫星追踪 ↗": "🛸 衛星雷達 · 業餘無線電衛星追蹤 ↗",
       "📲 卫星雷达 App 下载页 ↗": "📲 衛星雷達 App 下載頁 ↗",
       "呼号 Callsign: BA4VDC & VR2UJN": "呼號 Callsign: BA4VDC & VR2UJN",
